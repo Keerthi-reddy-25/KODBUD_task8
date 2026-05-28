@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaForge Studio — Premium Interactive Portfolio</title>
+  <meta name="description" content="Modern animated portfolio and startup landing page with glassmorphism, scroll effects, and interactive UI." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loader-ring"></div>
+    <p>Crafting your premium experience</p>
+  </div>
+
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="brand-block">
+      <span class="brand-mark">N</span>
+      <div>
+        <p class="brand-name">NovaForge</p>
+        <p class="brand-subtitle">Creative Systems</p>
+      </div>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#testimonials">Stories</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="navbar-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span class="icon-sun">☀</span>
+        <span class="icon-moon">☾</span>
+      </button>
+      <a class="mini-cta" href="#contact">Start a project</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="hero-background" aria-hidden="true">
+        <div class="grid-overlay"></div>
+        <div class="orb orb-a"></div>
+        <div class="orb orb-b"></div>
+        <div class="orb orb-c"></div>
+      </div>
+
+      <div class="hero-content reveal">
+        <div class="eyebrow-row">
+          <span class="pill">New · AI-powered brand systems</span>
+          <span class="pill soft">Available worldwide</span>
+        </div>
+
+        <h1 class="hero-title">
+          Design <span class="accent-text">premium digital</span><br />
+          experiences that convert.
+        </h1>
+
+        <p class="hero-copy">
+          We build immersive product stories, conversion-focused websites, and launch-ready visual systems for ambitious founders and creative teams.
+        </p>
+
+        <div class="hero-typing-block">
+          <div class="typing-label">We specialize in</div>
+          <div class="typing-text" id="typingText"></div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="primary-btn" href="#portfolio">View portfolio</a>
+          <a class="secondary-btn" href="#contact">Book strategy call</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong class="count-up" data-target="24">0</strong>
+            <span>launches shipped</span>
+          </div>
+          <div class="stat-item">
+            <strong class="count-up" data-target="96">0</strong>
+            <span>client retention</span>
+          </div>
+          <div class="stat-item">
+            <strong class="count-up" data-target="9">0</strong>
+            <span>design awards</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Showcase panel">
+        <div class="visual-panel glass-card">
+          <div class="panel-top">
+            <div class="status-dot active"></div>
+            <div class="status-dot"></div>
+            <div class="status-dot"></div>
+          </div>
+
+          <div class="dashboard-grid">
+            <div class="metric-card main-metric">
+              <p>Growth</p>
+              <h2>184%</h2>
+              <span>Month-over-month lift</span>
+            </div>
+            <div class="metric-card">
+              <p>Engagement</p>
+              <h3>92.4%</h3>
+            </div>
+            <div class="metric-card">
+              <p>Conversion</p>
+              <h3>6.9x</h3>
+            </div>
+            <div class="metric-card wide">
+              <div class="line-chart" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <p>Interactivity score</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="floating-badge badge-1">⚡ Motion ready</div>
+        <div class="floating-badge badge-2">✨ AI UX</div>
+        <div class="floating-badge badge-3">⛩ Glass UI</div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal">
+        <p class="section-kicker">About</p>
+        <h2>Creative engineering with cinematic polish.</h2>
+        <p>
+          We blend strategic storytelling, interactive systems, and modern front-end craftsmanship to build digital products that feel effortless and memorable.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <article class="glass-card reveal about-card">
+          <div class="icon-circle">◌</div>
+          <h3>Brand-led interfaces</h3>
+          <p>Every layout is crafted with tactile motion, clear hierarchy, and conversion goals embedded from day one.</p>
+        </article>
+
+        <article class="glass-card reveal about-card">
+          <div class="icon-circle">✦</div>
+          <h3>Performance-focused build</h3>
+          <p>Optimized interactions, responsive layouts, and lightweight code ensure fast and fluid experiences across every device.</p>
+        </article>
+
+        <article class="glass-card reveal about-card">
+          <div class="icon-circle">↗</div>
+          <h3>Launch-ready systems</h3>
+          <p>From discovery to polished handoff, we deliver immersive pages designed for showcases, launches, and investor meetings.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Services</p>
+        <h2>High-impact creative systems.</h2>
+        <p>From standout landing pages to rich visual storytelling, every service is designed for memorable first impressions.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-icon">◈</div>
+          <h3>Interactive Web Design</h3>
+          <p>Animated sections, layered UI, and immersive transitions crafted with fine-tuned motion systems.</p>
+          <ul>
+            <li>Motion design</li>
+            <li>Micro-interactions</li>
+            <li>Responsive storytelling</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">◍</div>
+          <h3>Conversion & UX</h3>
+          <p>Landing page experiences engineered to create clarity, reduce friction, and increase engagement.</p>
+          <ul>
+            <li>UX optimization</li>
+            <li>Funnel refinement</li>
+            <li>Analytics-led hooks</li>
+          </ul>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-icon">✦</div>
+          <h3>Creative Tech Stack</h3>
+          <p>We combine elegant front-end structure with advanced animation stacks to build standout product moments.</p>
+          <ul>
+            <li>GSAP-ready interactions</li>
+            <li>Glass UI systems</li>
+            <li>Modern code patterns</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section portfolio-section" id="portfolio">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Portfolio</p>
+        <h2>Recent creative directions.</h2>
+        <p>Filter through featured worlds illustrating product launches, editorial campaigns, and modern digital storytelling.</p>
+      </div>
+
+      <div class="gallery-controls reveal" id="galleryFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="product">Product</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <article class="gallery-item reveal" data-category="web">
+          <div class="gallery-image image-one" aria-hidden="true"></div>
+          <div class="gallery-overlay">
+            <p class="overlay-category">Web Experience</p>
+            <h3>Aether Commerce</h3>
+            <p>Responsive launch campaign with animated storytelling.</p>
+          </div>
+        </article>
+
+        <article class="gallery-item reveal" data-category="branding">
+          <div class="gallery-image image-two" aria-hidden="true"></div>
+          <div class="gallery-overlay">
+            <p class="overlay-category">Branding</p>
+            <h3>Monarch Identity</h3>
+            <p>Luxury editorial direction wrapped in neon minimalism.</p>
+          </div>
+        </article>
+
+        <article class="gallery-item reveal" data-category="product">
+          <div class="gallery-image image-three" aria-hidden="true"></div>
+          <div class="gallery-overlay">
+            <p class="overlay-category">Product UI</p>
+            <h3>Pulse OS</h3>
+            <p>Dashboard system for live analytics and data storytelling.</p>
+          </div>
+        </article>
+
+        <article class="gallery-item reveal" data-category="web">
+          <div class="gallery-image image-four" aria-hidden="true"></div>
+          <div class="gallery-overlay">
+            <p class="overlay-category">Web Design</p>
+            <h3>Velvet Launch</h3>
+            <p>Bold campaign site with cinematic hero sequencing.</p>
+          </div>
+        </article>
+
+        <article class="gallery-item reveal" data-category="branding">
+          <div class="gallery-image image-five" aria-hidden="true"></div>
+          <div class="gallery-overlay">
+            <p class="overlay-category">Identity</p>
+            <h3>Spark Atelier</h3>
+            <p>Futuristic visual language for a design-forward studio.</p>
+          </div>
+        </article>
+
+        <article class="gallery-item reveal" data-category="product">
+          <div class="gallery-image image-six" aria-hidden="true"></div>
+          <div class="gallery-overlay">
+            <p class="overlay-category">Product Story</p>
+            <h3>Orbit Metrics</h3>
+            <p>Interactive reporting interface with elegant motion cues.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section testimonials-section" id="testimonials">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Testimonials</p>
+        <h2>What founders love about working with us.</h2>
+      </div>
+
+      <div class="testimonial-slider reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <article class="testimonial-card active">
+            <p>“NovaForge transformed our product launch into an event. The motion language made the whole experience feel premium.”</p>
+            <div class="testimonial-author">
+              <strong>Amara Voss</strong>
+              <span>Founder — Aether Commerce</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p>“Fast, elegant, and deeply thoughtful. Every interaction feels intentional, and the final presentation was unforgettable.”</p>
+            <div class="testimonial-author">
+              <strong>Leo Mercer</strong>
+              <span>CMO — Spark Atelier</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p>“Their design systems approach created a brand presence that investors immediately understood and trusted.”</p>
+            <div class="testimonial-author">
+              <strong>Nia Kelle</strong>
+              <span>VP Growth — Orbit Metrics</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevSlide">←</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextSlide">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-copy reveal">
+        <p class="section-kicker">Contact</p>
+        <h2>Ready to build something bold?</h2>
+        <p>Let’s shape a launch page, campaign site, or immersive portfolio that feels like the future.</p>
+
+        <div class="contact-points">
+          <div class="contact-point">
+            <span class="point-icon">✉</span>
+            <p>hello@novaforge.dev</p>
+          </div>
+          <div class="contact-point">
+            <span class="point-icon">↗</span>
+            <p>Available for select collaborations</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="glass-card contact-form reveal" id="contactForm">
+        <div class="field-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+
+        <div class="field-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+
+        <div class="field-group">
+          <label for="project">Project</label>
+          <input type="text" id="project" name="project" placeholder="Website / Campaign / Product" required />
+        </div>
+
+        <div class="field-group">
+          <label for="message">Details</label>
+          <textarea id="message" name="message" rows="5" placeholder="Share the vision" required></textarea>
+        </div>
+
+        <button class="primary-btn submit-btn" type="submit">Send inquiry</button>
+        <p class="form-status" id="formStatus">We usually respond within 2 business days.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 NovaForge Studio. Crafted for premium interactive showcases.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

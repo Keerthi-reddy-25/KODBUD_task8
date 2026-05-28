@@ -1,0 +1,9 @@
+{
+  "name": "novaforge-portfolio-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive premium portfolio landing page with animated UI",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
